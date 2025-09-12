@@ -1,0 +1,799 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+}
+.head.nav{
+    height: 100%;
+    width: 100%;
+    border: 2px solid;
+}
+.nav{
+    height: 100px;
+    width: 100%;
+    /* border: 1px solid; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(227, 243, 249);
+    position: fixed;
+}
+.nav i{
+    font-size: 30px;
+
+}
+.home{
+    height: 100vh;
+    background-color: antiquewhite;
+    background-image: url(./home.jpg);
+    background-size: cover;
+    
+   
+}
+.page2{
+    height: 100vh;
+    width: 100%;
+    /* border: 1px solid; */
+   position: relative;
+}
+.page2 h2{
+    position: absolute;
+    top: 30px;
+    left: 29rem;
+    font-size: 30px;
+    font-weight: 500;
+}
+.page2 h4{
+     position: absolute;
+    top: 70px;
+    left: 29rem;
+    font-size: 20px;
+    font-weight: 500;
+
+}
+.page2 p{
+     position: absolute;
+    top: 130px;
+    left: 29rem;
+    word-spacing: 10px;
+    font-size: 20px;
+    font-weight:initial;
+}
+.icon1{
+    width: 320px;
+    height: 250px;
+    /* border: 1px solid; */
+    position: absolute;
+    left: 5rem;
+    bottom: 1rem;
+    box-shadow: 1px 1px 1px 1px grey;
+}
+.icon1 i{
+    position: absolute;
+    left: 45%;
+    font-size: 1.5rem;
+}
+.icon1 h1{
+    position: absolute;
+    left: 30%;
+    top: 15%;
+    
+    
+}
+.icon1 p{
+    position: absolute;
+    left: 5%;
+    top: 40%;
+}
+.icon2{
+    width: 320px;
+    height: 250px;
+    /* border: 1px solid; */
+    position: absolute;
+    left: 28rem;
+    bottom: 1rem;
+    box-shadow: 1px 1px 1px 1px grey;
+}
+.icon2 i{
+    position: absolute;
+    left: 45%;
+    font-size: 1.5rem;
+}
+.icon2 h1{
+    position: absolute;
+    left: 20%;
+    top: 15%;
+    
+}
+.icon2 p{
+    position: absolute;
+    left: 5%;
+    top: 40%;
+}
+.icon3{
+    width: 320px;
+    height: 250px;
+    /* border: 1px solid; */
+    position: absolute;
+    left: 51rem;
+    bottom: 1rem;
+    box-shadow: 1px 1px 1px 1px grey;
+}
+.icon3 i{
+    position: absolute;
+    left: 45%;
+    font-size: 1.5rem;
+}
+.icon3 h1{
+    position: absolute;
+    left: 30%;
+    top: 15%;
+    
+}
+.icon3 p{
+    position: absolute;
+    left: 5%;
+    top: 40%;
+}
+.icon4{
+    width: 320px;
+    height: 250px;
+    /* border: 1px solid; */
+    position: absolute;
+    left: 73rem;
+    bottom: 1rem;
+    box-shadow: 1px 1px 1px 1px grey;
+}
+.icon4 i{
+    position: absolute;
+    left: 45%;
+    font-size: 1.5rem;
+}
+.icon4 h1{
+    position: absolute;
+    left: 28%;
+    top: 15%;
+    
+}
+.icon4 p{
+    position: absolute;
+    left: 5%;
+    top: 40%;
+}
+.page3{
+    height: 100vh;
+    width: 100%;
+    /* border: 1px solid; */
+    position: relative;
+    background-color:gainsboro;
+}
+.page3 h1{
+    position: absolute;
+    left: 40%;
+    top: 30px;
+}
+.b1 {
+    height: 70%;
+    width: 20%;
+    /* border: 1px solid; */
+    left: 20%;
+    top: 20%;
+    position: absolute;
+    background-color: azure;
+    
+}
+.b1 h1{
+    left: 30%;
+    top: 10px;  
+}
+.b1 h2{
+   position: absolute;
+   left: 30%;
+   top: 15%;
+   font-size: 30px;
+}
+.b1 p{
+    position: absolute;
+    left: 20%;
+    top: 30%;
+    font-size: 20px;
+    padding: 10px;
+    line-height: 200%;
+}
+.b2 {
+    height: 70%;
+    width: 20%;
+    /* border: 1px solid; */
+    left: 43%;
+    top: 20%;
+    position: absolute;
+    background-color: rgb(181, 227, 212);
+
+}
+.b2 h1{
+    left: 30%;
+    top: 10px;  
+}
+.b2 h2{
+   position: absolute;
+   left: 30%;
+   top: 15%;
+   font-size: 30px;
+}
+.b2 p{
+    position: absolute;
+    left: 20%;
+    top: 30%;
+    font-size: 20px;
+    padding: 10px;
+    line-height: 200%;
+}
+.b3 {
+    height: 70%;
+    width: 20%;
+    /* border: 1px solid; */
+    left: 66%;
+    top: 20%;
+    position: absolute;
+    background-color: azure;
+
+}
+.b3 h1{
+    left: 30%;
+    top: 10px;  
+}
+.b3 h2{
+   position: absolute;
+   left: 30%;
+   top: 15%;
+   font-size: 30px;
+}
+.b3 p{
+    position: absolute;
+    left: 20%;
+    top: 30%;
+    font-size: 20px;
+    padding: 10px;
+    line-height: 200%;
+}
+
+.page4{
+    height: 100vh;
+    width: 100%;
+    /* border: 1px solid; */
+    position: relative;
+}
+.box1{
+    position: absolute;
+    width: 25%;
+    height: 35%;
+    /* border: 1px solid; */
+    top: 15%;
+    left: 10%;
+    background-image: url(./box1.jpg);
+    background-size: cover;
+}
+.box1:hover{
+    filter: grayscale(1) brightness(0.4);
+    transform: matrix3d(0.1s);
+}
+
+.box1 {
+    background-image: url(./box1.jpg);
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%);
+    transition: filter 0.5s ease;
+}
+
+.box2{
+    position: absolute;
+    width: 25%;
+    height: 35%;
+    /* border: 1px solid; */
+    top: 15%;
+    left: 39%;
+    background-image: url(./box2.jpg);
+    background-size: cover;
+
+}
+.box2:hover{
+    filter: grayscale(1) brightness(0.4);
+    transform: matrix3d(0.5);
+}
+.box3{
+    position: absolute;
+    width: 25%;
+    height: 35%;
+    /* border: 1px solid; */
+    top: 55%;
+    left: 10%;
+    background-image: url(./box3.jpg);
+    background-size: cover;
+}
+.box3:hover{
+    filter: grayscale(1) brightness(0.4);
+      transform: matrix3d();
+}
+.box4{
+    position: absolute;
+    width: 25%;
+    height: 35%;
+    /* border: 1px solid; */
+    top: 55%;
+    left: 39%;
+    background-image: url(./box4.jpg);
+    background-size: cover;
+}
+.box4:hover{
+    filter: grayscale(1) brightness(0.4);
+      transform: matrix3d();
+}
+.box5{
+    position: absolute;
+    width: 25%;
+    height: 75%;
+    /* border: 1px solid; */
+    left: 69%;
+    top: 15%;
+    background-image: url(./box5.jpg);
+    background-size: cover;
+}
+.box5:hover{
+    filter: grayscale(1) brightness(0.4);
+      transform: matrix3d();
+}
+.page5{
+    height: 90vh;
+    width: 85%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr ;
+      gap: 50px;
+     
+      margin: 0 0 0 140px ;
+
+
+}
+.grid{
+    margin: 0 0 0 0;
+    
+  
+}
+.grid:hover{
+    filter: grayscale(1) brightness(0.4);
+    transform: matrix3d();
+}
+.grid1{
+    grid-column: span 2;
+    grid-row: span 2;
+    background-image: url(./g1.jpg);
+    background-size: cover;
+}
+.grid2{
+    background-image: url(./g2.jpg);
+    background-size: cover;
+}
+.grid3{
+    background-image: url(./g3.jpeg);
+    background-size: cover;
+}
+
+/* ---------- Responsive Design for Phones ---------- */
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .nav h1 {
+        font-size: 24px;
+    }
+
+    .nav i {
+        font-size: 24px;
+        margin-top: 10px;
+    }
+
+    /* HOME SECTION */
+    .home {
+        background-position: center;
+        background-size: cover;
+    }
+
+    /* PAGE 2 - Text Content */
+    .page2 {
+        height: auto;
+        padding: 20px;
+    }
+
+    .page2 h2,
+    .page2 h4,
+    .page2 p {
+        position: static;
+        text-align: center;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    /* ICON BOXES */
+    .icon1,
+    .icon2,
+    .icon3,
+    .icon4 {
+        position: static;
+        margin: 20px auto;
+        width: 90%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .icon1 i,
+    .icon2 i,
+    .icon3 i,
+    .icon4 i,
+    .icon1 h1,
+    .icon2 h1,
+    .icon3 h1,
+    .icon4 h1,
+    .icon1 p,
+    .icon2 p,
+    .icon3 p,
+    .icon4 p {
+        position: static;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    /* PAGE 3 - PRICING */
+    .page3 {
+        height: auto;
+        padding: 20px;
+    }
+
+    .page3 h1 {
+        position: static;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .b1, .b2, .b3 {
+        position: static;
+        width: 90%;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    .b1 h1, .b2 h1, .b3 h1,
+    .b1 h2, .b2 h2, .b3 h2,
+    .b1 p, .b2 p, .b3 p {
+        position: static;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    /* PAGE 4 - WORK BOXES */
+    .page4 {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .box1, .box2, .box3, .box4, .box5 {
+        position: static;
+        width: 90%;
+        height: 200px;
+        margin: 10px 0;
+    }
+
+    /* PAGE 5 - GRID GALLERY */
+    .page5 {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        margin: 0 auto;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .grid1, .grid2, .grid3 {
+        width: 100%;
+        height: 200px;
+        background-position: center;
+        background-size: cover;
+    }
+}
+
+
+
+
+.menu {
+        height: 100vh;
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 30px;
+    }
+
+    /* Close Button */
+    .menu .close-btn {
+        font-size: 28px;
+        cursor: pointer;
+        text-align: right;
+    }
+
+    /* Menu Items */
+    .menu ul {
+        list-style: none;
+        text-align: center;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .menu ul li {
+        margin: 15px 0;
+    }
+
+    .menu ul li a {
+        text-decoration: none;
+        font-size: 22px;
+        color: black;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    .menu ul li a:hover {
+        color: #007bff;
+    }
+
+    /* Social Icons */
+    .social {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .social a {
+        margin: 0 8px;
+        color: black;
+        font-size: 18px;
+        transition: color 0.3s;
+    }
+
+    .social a:hover {
+        color: #007bff;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        font-size: 12px;
+        color: gray;
+        padding-bottom: 10px;
+    }
+
+
+
+        header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .menu-btn {
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    /* Overlay Background */
+    .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.6);
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+    }
+
+    /* Slide Menu */
+    .side-menu {
+        position: fixed;
+        top: 0;
+        right: -50%;
+        width: 50%;
+        height: 100%;
+        background: white;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: all 0.3s ease;
+    }
+
+    /* Close Button */
+    .close-btn {
+        font-size: 28px;
+        cursor: pointer;
+        text-align: right;
+    }
+
+    /* Menu Items */
+    .side-menu ul {
+        list-style: none;
+        text-align: center;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .side-menu ul li {
+        margin: 15px 0;
+    }
+
+    .side-menu ul li a {
+        text-decoration: none;
+        font-size: 22px;
+        color: black;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    .side-menu ul li a:hover {
+        color: #007bff;
+    }
+
+    /* Social Icons */
+    .social {
+        text-align: center;
+    }
+
+    .social a {
+        margin: 0 8px;
+        color: black;
+        font-size: 18px;
+        transition: color 0.3s;
+    }
+
+    .social a:hover {
+        color: #007bff;
+    }
+
+    footer {
+        text-align: center;
+        font-size: 12px;
+        color: gray;
+        margin-top: 10px;
+    }
+
+    /* Active States */
+    .overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .side-menu.active {
+        right: 0;
+    }
+
+
+
+
+
+
+
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f8f8f8;
+       
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+
+    main {
+        flex: 1;
+        padding: 40px;
+        text-align: center;
+       
+    }
+    .lastpage{
+        height: 100%;
+        width: 100%;
+        background-image: url(./login.jpg);
+        background-size: cover;
+    }
+
+    .login-container {
+        background: white;
+        max-width: 350px;
+        margin: auto;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+           background-image: url(./login.jpg);
+        background-size: cover;
+    }
+
+    h2 {
+        margin-bottom: 5px;
+    }
+
+    p {
+        color: gray;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        outline: none;
+    }
+
+    input:focus {
+        border-color: #6c63ff;
+    }
+
+    .remember-me {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    button {
+        width: 100%;
+        background: #6c63ff;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #5a54d1;
+    }
+
+    footer {
+        padding: 20px;
+        text-align: center;
+        font-size: 14px;
+        background: #eee;
+    }
+

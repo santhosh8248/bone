@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<div class="head">
+    <div class="nav">
+        <h1>BONE</h1>
+        <i class="fa-solid fa-bars"></i>
+    </div>
+    <div class="home">   </div>
+    <div class="page2" id="page2">
+        <h2>From Zero to Hero</h2>
+        <h4>Bone expands your possibilities</h4>
+        <p>Sed lacus augue, congue vel dapibus at, convallis semper lorem. Etiam volutpat, <br> est eget feugiat tristique, erat leo ullamcorper turpis, vel auctor <br> nunc diam vitae urna. Aliquam quis lacus et augue bibendum tincidunt. <br> Duis id cursus ex. Sed cursus tortor id vehicula finibus. <br> Nulla in pharetra lacus. Nulla nec elit nec sem feugiat eleifend <br> sed sed neque. Mauris consequat in purus id , sit amet pulvinar orci venenatis a.</p>
+         
+
+    <div class="icon1"><i class="fa-solid fa-camera"></i>
+    <h1>concept</h1>
+    <p>We bring ideas to live. Lorem <br> ipsum dolor sit amet.</p></div>
+
+    <div class="icon2"><i class="fa-solid fa-desktop"></i>
+    <h1>Photography</h1>
+    <p>We bring ideas to live. Lorem <br> ipsum dolor sit amet.</p></div>
+
+    <div class="icon3"><i class="fa-solid fa-pizza-slice"></i>
+    <h1>Design</h1>
+    <p>We bring ideas to live. Lorem <br> ipsum dolor sit amet.</p></div>
+
+    <div class="icon4"><i class="fa-solid fa-lightbulb"></i>
+        <h1>Great food</h1>
+    <p>We bring ideas to live. Lorem <br> ipsum dolor sit amet.</p></div>
+
+    </div>
+   <div class="page3" id="page3">
+    <h1>A fantastic price</h1>
+    <div class="b1">
+        <h1>Silver</h1>
+        <h2>€ 20 /m</h2>
+        <p>Basic support <br>
+   Basic features <br>
+    Basic documentation <br>
+    10 Iterations <br>
+   Basic concept <br>
+   10 Websites <br>
+   1TB Bandwidth <br>
+ </p>
+    </div>
+    <div class="b2">
+    <h1>Gold</h1>
+    <h2>€ 40 /m</h2>
+    <p>Basic support <br>
+   Basic features <br>
+  Basic documentation <br>
+  10 Iterations <br> 
+  Basic concept <br>
+  10 Websites <br>
+  1TB Bandwidth <br>
+ </p>
+   </div>
+   <div class="b3">
+    <h1>Diamond</h1>
+    <h2>€ 55 /m</h2>
+    <p>Basic support <br>
+  Basic features <br>
+  Basic documentation <br>
+  10 Iterations <br>
+  Basic concept <br>
+  10 Websites <br>
+  1TB Bandwidth <br>
+ </p>
+   </div>
+</div>
+
+
+<div class="page4" id="page4">
+    <h1>WORK</h1>
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+    <div class="box4"></div>
+    <div class="box5"></div>
+</div>
+
+ 
+
+<div class="page5">
+
+
+  <div class="grid1 grid"> </div>
+  <div class="grid2  grid"> </div>
+  <div class="grid3  grid"> </div>
+  </div>
+
+
+
+
+</div>
+
+
+  
+
+
+    <div class="nav">
+        <h1>BONE</h1>
+        <i class="fa-solid fa-bars menu-btn"></i>
+    </div>
+
+   
+    <div class="overlay"></div>
+
+    <!-- Side Menu -->
+    <div class="side-menu">
+        <div class="close-btn">&times;</div>
+        <ul>
+            <li><a href="http://127.0.0.1:5500/nav.html">Portfolio</a></li>
+            <li><a href="#page2">Pages</a></li>
+            <li><a href="#jeeva">Blog</a></li>
+            <li><a href="#page3">Features</a></li>
+            <li><a href="#page">Shop</a></li>
+            <li><a href="#jeeva">Buy Bone</a></li>
+        </ul>
+        <div>
+            <div class="social">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+           
+        </div>
+    </div>
+
+    <script>
+        const menuBtn = document.querySelector('.menu-btn');
+        const closeBtn = document.querySelector('.close-btn');
+        const overlay = document.querySelector('.overlay');
+        const sideMenu = document.querySelector('.side-menu');
+
+        menuBtn.addEventListener('click', () => {
+            overlay.classList.add('active');
+            sideMenu.classList.add('active');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            overlay.classList.remove('active');
+            sideMenu.classList.remove('active');
+        });
+
+        overlay.addEventListener('click', () => {
+            overlay.classList.remove('active');
+            sideMenu.classList.remove('active');
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+<main>
+    <p>Welcome to our website. Scroll down to log in.</p>
+</main>
+
+<footer>
+    <div class="lastpage" id="jeeva">
+    <div class="login-container">
+        <h2>Welcome back 👋</h2>
+        <p>Log in to your account</p>
+
+        <input type="email" id="email" placeholder="What is your email?" required>
+        <input type="password" id="password" placeholder="Enter your password" required>
+
+        <div class="remember-me">
+            <label><input type="checkbox" id="rememberMe"> Remember me</label>
+            <a href="#" style="color:#6c63ff;">Forgot password?</a>
+        </div>
+
+        <button onclick="login()">Continue</button>
+        <p ><a href="#" style="color:#6c63ff;">Sign up</a></p>
+    </div>
+    </div>
+</footer>
+
+<script>
+    // Load saved data from localStorage
+    window.onload = function() {
+        const savedEmail = localStorage.getItem('email');
+        const savedPassword = localStorage.getItem('password');
+        if (savedEmail && savedPassword) {
+            document.getElementById('email').value = savedEmail;
+            document.getElementById('password').value = savedPassword;
+            document.getElementById('rememberMe').checked = true;
+        }
+    }
+
+    function login() {
+        const email = document.getElementById('email').value;
+        const password = document.getElementById('password').value;
+        const rememberMe = document.getElementById('rememberMe').checked;
+
+        if (rememberMe) {
+            localStorage.setItem('email', email);
+            localStorage.setItem('password', password);
+        } else {
+            localStorage.removeItem('email');
+            localStorage.removeItem('password');
+        }
+
+        alert("Login successful!");
+    }
+
+
+   
+    
+        function saveName() {
+            let name = document.getElementById('name').value;
+            localStorage.setItem('username', name);
+            alert("Name saved!");
+        }
+
+        function loadName() {
+            let storedName = localStorage.getItem('username');
+            if (storedName) {
+                document.getElementById('output').innerText = "Hello, " + storedName;
+            } else {
+                document.getElementById('output').innerText = "No name found in storage.";
+            }
+        }
+
+</script>
+
+
+
+
+
+</body>
+</html>
